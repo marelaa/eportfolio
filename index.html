@@ -129,16 +129,17 @@
                 <div class="project-card project-card-split" data-category="hardware">
                     <div class="card-inner">
                         <div class="project-image">
-                            <img src="img/fmo.jpeg" alt="FM Optoelectronic Link transmitter board" style="width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 8px;">
-                                </div>
-                                    <div class="project-content">
-                                        <h3 class="project-title metallic-blue-text">FM Optoelectronic Link: Transmitter</h3>
-                                        <p class="project-description">Design of the transmitter stage of an analog <strong class="metallic-text">frequency-modulated optical link</strong>. The audio signal goes through an <strong>active pre-emphasis filter</strong> (two op-amp stages, single 3.3 V supply), then drives a <strong>VCO</strong> whose output switches an <strong>infrared LED</strong> through a <strong>MOSFET driver</strong>. Work covered <strong>transfer function derivation</strong>, component sizing, <strong>PSpice simulation</strong> and <strong>bench measurements</strong>, with simulated and measured Bode plots compared against the specification.</p>
+                            <img src="img/loudspeaker.jpeg" alt="FM Optoelectronic: receiver board" style="width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 8px;">
+                                        </div>
+<div class="project-content">
+    <h3 class="project-title metallic-blue-text">Analog Modulated Optical Link: Audio Chain</h3>
+    <p class="project-description">Design of the <strong class="metallic-text">audio chain of an analog modulated optical link</strong>. The audio signal goes through an <strong>input filter</strong>, then drives a <strong>VCO</strong> whose output switches an <strong>infrared LED</strong> through a <strong>MOSFET driver</strong>. The <strong>receiver</strong> (amplification stage, <strong>PLL</strong> and <strong>audio filter</strong>) recovers the original audio signal. Key characteristics: <strong>260 kHz</strong> center frequency, <strong>16.9 kHz</strong> bandwidth and a <strong>5 V</strong> supply.</p>
                                         <div class="project-tech">
                                             <span class="tech-tag">PSpice</span>
                                             <span class="tech-tag">VCO</span>
                                             <span class="tech-tag">Filters</span>
-                                            <span class="tech-tag">MATLAB</span>
+                                            <span class="tech-tag">PLL</span>
+                                             <span class="tech-tag">MATLAB</span>
                                 </div>
                              </div>
                         </div>
