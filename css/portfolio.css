@@ -2519,9 +2519,9 @@ html {
 
 .welcome-photo img {
     width: 80%;
-    height: 370px;
-    object-fit: cover;
-    object-position: center top;   /* garde le visage dans le cadre */
+    height: auto;
+    /* object-fit: cover; */
+    /*object-position: center top;*/   /* garde le visage dans le cadre */
     border-radius: 18px;
     border: 1px solid var(--border-color);
     box-shadow: var(--shadow);
