@@ -2505,7 +2505,7 @@ html {
 /* Welcome : texte à gauche, photo à droite */
 .welcome-split {
     display: grid;
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 1.8fr 1fr;
     gap: 2rem;
     align-items: center;
     max-width: 1000px;
@@ -2518,8 +2518,8 @@ html {
 }
 
 .welcome-photo img {
-    width: 100%;
-    max-height: 480px;
+    width: 80%;
+    max-height: 340px;
     object-fit: cover;
     object-position: center top;   /* garde le visage dans le cadre */
     border-radius: 18px;
