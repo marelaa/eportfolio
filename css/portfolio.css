@@ -2519,7 +2519,7 @@ html {
 
 .welcome-photo img {
     width: 80%;
-    height: 340px;
+    height: 370px;
     object-fit: cover;
     object-position: center top;   /* garde le visage dans le cadre */
     border-radius: 18px;
