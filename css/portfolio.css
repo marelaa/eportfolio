@@ -2262,6 +2262,9 @@ html {
     font-size: 0.95rem;
     line-height: 1.5;
 }
+.achievement-item::before {
+    color: #ffffff !important;
+}
 
 .achievement-icon {
     font-size: 1.1rem;
