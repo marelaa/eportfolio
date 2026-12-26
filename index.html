@@ -871,7 +871,7 @@
                 const message = formData.get('message');
                 
                 // Create mailto link with form data
-                const mailtoLink = `marwaghazaoui2020@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+                const mailtoLink = `mailto:marwaghazaoui2020@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
                     `Hi Marwa,\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}\n\nBest regards,\n${name}`
                 )}`;
                 
@@ -1048,7 +1048,7 @@
                     // Create download link
                     const link = document.createElement('a');
                     link.href = 'img/cv.pdf';
-                    link.download = 'Deeraj_P_Menon_CV.pdf';
+                    link.download = 'ghazaoui_marwa_CV.pdf';
                     link.target = '_blank';
                     
                     // Trigger download
