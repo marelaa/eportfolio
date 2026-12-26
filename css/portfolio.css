@@ -334,7 +334,7 @@
 
 /* Metallic Glowing Text Effects */
 .metallic-text {
-    background: var(--metallic-gold);
+    background: var(--text-primary);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
