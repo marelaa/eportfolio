@@ -2546,6 +2546,10 @@ html {
 .welcome-photo img {
     object-position: center 25%;
 }
+.experience-achievements .achievement-item::before {
+    color: var(--text-secondary) !important;
+    background-color: var(--text-secondary) !important;
+}
 /* Sous-titres */
 .subsection-title {
   color: var(--text-main);
