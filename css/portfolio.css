@@ -2477,7 +2477,7 @@ html {
 }
 .experience-summary p,
 .achievement-item span {
-  color: #ffffff;
+  color: var(--text-secondary);
 }
 .experience-summary strong,
 .experience-summary .metallic-text {
