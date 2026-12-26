@@ -20,7 +20,7 @@
       .mobility-card .achievement-item::before { display: none; } /* emoji already acts as the bullet */
       .mobility-languages { display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; }
       .mobility-lang { display: flex; align-items: center; gap: 1rem; }
-      .mobility-level { color: var(--text-main); font-weight: 500; }
+      .mobility-level { color: var( --text-secondary); font-weight: 500; }
       .mobility-card .experience-summary { margin-bottom: 1.25rem; }
       @media (max-width: 480px) {
         .mobility-card { padding: 1.25rem; }
@@ -480,22 +480,22 @@
 
       <!-- Languages -->
       <div class="Career-card mobility-card">
-        <h3 class="project-title metallic-blue-text">Languages</h3>
+        <h3 class="project-title">Languages</h3>
         <div class="mobility-languages">
           <div class="mobility-lang">
             <span class="skill-item">English</span>
-            <span class="project-description">Fluent</span>
+            <span class="mobility-level">Fluent</span>
           </div>
           <div class="mobility-lang">
             <span class="skill-item">French</span>
-            <span class="project-description">Fluent</span>
+            <span class="mobility-level">Fluent</span>
           </div>
         </div>
       </div>
 
       <!-- Current mobility -->
-      <div class="project-card">
-        <h3 class=""project-title metallic-blue-text">Current Mobility</h3>
+      <div class="Career-card mobility-card">
+        <h3 class="mobility-languages">Current Mobility</h3>
 
         <div class="project-description">
           <p>
@@ -700,19 +700,18 @@
       </div>
 
       
-      <div class="project-card">
-        <div class="card-inner">
-          <div class="project-content">
-            <h3 class="project-title">🎯 Sport</h3>
-            <p class="project-description">What you do, how long, and what it gives you.</p>
-            <div class="project-tech">
-              <span class="tech-tag">Skill 1</span>
-              <span class="tech-tag">Skill 2</span>
-            </div>
+    <div class="project-card">
+      <div class="card-inner">
+        <div class="project-content">
+          <h3 class="project-title">🎯 Sport</h3>
+          <p class="project-description">I play badminton, which has sharpened my focus and reflexes. It has taught me to make quick decisions and stay composed under pressure.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Focus</span>
+            <span class="tech-tag">Quick decision-making</span>
           </div>
         </div>
       </div>
-      
+    </div>
 
     </div>
   </div>
