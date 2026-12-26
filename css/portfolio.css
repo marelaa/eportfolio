@@ -2253,6 +2253,8 @@ html {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+     color: #ffffff !important;
+    
 }
 
 .achievement-item {
@@ -2477,7 +2479,7 @@ html {
 }
 .experience-summary p,
 .achievement-item span {
-  color: var(--text-main);
+  color: #ffffff;
 }
 .experience-summary strong,
 .experience-summary .metallic-text {
@@ -2493,7 +2495,7 @@ html {
   height: 6px;
   margin-top: 0.55em;
   border-radius: 50%;
-  background: var(--accent);
+  background: #ffffff;
 }
 
 /* Tags sobres */
