@@ -1020,12 +1020,14 @@ body {
 .skill-category-title {
     font-size: 1.25rem;
     font-weight: 600;
-   
     margin-bottom: 1.5rem;
     position: relative;
     z-index: 2;
+    background: none !important;
+    color: #38bdf8 !important;
+    -webkit-text-fill-color: #38bdf8 !important;
+    text-shadow: none !important;
 }
-
 .skills-list {
     display: flex;
     flex-wrap: wrap;
