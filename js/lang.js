@@ -2,8 +2,8 @@
 (function () {
   // Long paragraphs: [start of the English text, French HTML]
   const P = [
-    ["Electronics Engineering student at", "Élève ingénieure en électronique à l'<strong>ENSEEIHT</strong>, passionnée par les <strong>systèmes embarqués</strong> et la <strong>programmation</strong>. Je conçois des solutions concrètes qui associent matériel et logiciel."],
-    ["I'm an Electronics Engineering student", "Je suis élève ingénieure en <strong class='metallic-blue-text'>électronique</strong> à l'ENSEEIHT (Toulouse, France), option <strong>Intégration de Systèmes</strong>, en double diplôme avec l'ENSAM (Rabat, Maroc). J'aime la programmation FPGA, la conception de circuits, le traitement du signal et le machine learning. Je recherche un stage de trois mois à partir de juin."],
+    ["From circuits to code", "Des <strong>circuits</strong> au <strong>code</strong> : je conçois des systèmes électroniques qui répondent à des problèmes concrets."],
+    ["I'm an Electronics Engineering student", "Je suis élève ingénieure en <strong class='metallic-blue-text'>électronique</strong> à l'ENSEEIHT (Toulouse, France), option <strong>Intégration de Systèmes</strong>, en double diplôme avec l'ENSAM (Rabat, Maroc). Passionnée par la programmation FPGA, la conception de circuits, le traitement du signal et le machine learning. Je recherche un stage de trois mois à partir de juin."],
     ["Design of the audio chain", "Conception de la <strong>chaîne audio d'une liaison optique à modulation analogique</strong>. Le signal audio traverse un filtre d'entrée puis pilote un VCO, dont la sortie commande une LED infrarouge via un driver MOSFET. Le récepteur (amplification, PLL et filtre audio) restitue le signal d'origine. Caractéristiques : fréquence centrale de <strong>260 kHz</strong>, bande passante de <strong>16,9 kHz</strong> et alimentation <strong>5 V</strong>."],
     ["Developed and optimi", "Développement et optimisation d'un modulateur FSK en <strong>C</strong> (échantillonnage à 192 kHz), vérifié par rapport à une <strong>référence MATLAB</strong>. J'ai comparé une version standard à une version optimisée (déroulage de boucle, valeurs précalculées) et mesuré le temps d'exécution avec le timer matériel du DSP."],
     ["4WD robot with", "<strong>Robot 4 roues motrices avec suivi de ligne et commande Bluetooth</strong>. Trois capteurs IR permettent de suivre la ligne, et une pince actionnée par un servomoteur saisit et transporte un cube. Les moteurs sont pilotés par un driver L298N."],
@@ -31,7 +31,7 @@
   // Short texts: English : French
   const T = {
     "Welcome":"Accueil","Engineering":"Ingénierie","Career":"Parcours","Mobility":"Mobilité","Engagement":"Engagement","Activities":"Activités","contact":"Contact",
-    "Hello, I'm":"Bonjour, je suis","Electronics Student":"Étudiante en électronique","Embedded Systems Enthusiast":"Passionnée de systèmes embarqués",
+    "Hello, I'm":"Bonjour, je suis","Electronics Student":"Étudiante en électronique","Systems Integration":"Intégration de Systèmes",,
     "View My Work":"Voir mes projets","Get In Touch":"Me contacter",
     "Projects and skills from my engineering studies":"Projets et compétences issus de ma formation d'ingénieure",
     "Projects":"Projets","Filter by Category:":"Filtrer par catégorie :","All Projects":"Tous les projets","Hardware":"Matériel","Software":"Logiciel",
@@ -40,7 +40,7 @@
     "4WD Line Follower & Gripper Robot":"Robot 4WD suiveur de ligne à pince",
     "FPGA Front-End Acquisition System":"Système d'acquisition front-end sur FPGA",
     "FIR Filter on DSP TMS320C6678":"Filtre FIR sur DSP TMS320C6678",
-    "Laboratory Earthquake Time Prediction":"Prédiction de séismes en laboratoire",
+    "Laboratory Earthquake Time Prediction":"Prédiction du temps avant un séisme en laboratoire",
     "Robot Obstacle Avoidance":"Robot à évitement d'obstacles",
     "Switched Capacitor Anti-Aliasing Filter":"Filtre anti-repliement à capacités commutées",
     "Signal Processing":"Traitement du signal","Loop unrolling":"Déroulage de boucle","Filters":"Filtres","IR Sensors":"Capteurs IR","Servo Motor":"Servomoteur",
