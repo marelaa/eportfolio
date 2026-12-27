@@ -1190,39 +1190,39 @@
     <script src="js/portfolio.js"></script>
     <script src="js/card-tilt.js"></script>
                        
-<script src="js/lang.js"></script>
+    <script src="js/lang.js"></script>
 
 
 
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  let cvLang = 'fr';
-  const file = () => cvLang === 'fr' ? 'img/cv.pdf' : 'img/ghazaoui_marwa_cv_eng.pdf';
-  const buttons = [];
-
-  document.querySelectorAll('.cv-actions, .mobile-cv-actions').forEach(function (box) {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'btn btn-secondary';
-    btn.textContent = 'CV : Français';
-    box.appendChild(btn);
-    buttons.push(btn);
-
-    btn.addEventListener('click', function () {
-      cvLang = cvLang === 'fr' ? 'en' : 'fr';
-      buttons.forEach(b => b.textContent = cvLang === 'fr' ? 'CV : Français' : 'CV: English');
-      const frame = document.querySelector('.cv-iframe');
-      if (frame) frame.src = file() + '#toolbar=0&navpanes=0&scrollbar=0';
-    });
-  });
-
-  window.downloadCV = function () {
-    const link = document.createElement('a');
-    link.href = file();
-    link.download = 'ghazaoui_marwa_CV_' + cvLang + '.pdf';
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
+        <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          let cvLang = 'fr';
+          const file = () => cvLang === 'fr' ? 'img/cv.pdf' : 'img/ghazaoui_marwa_cv_eng.pdf';
+          const buttons = [];
+        
+          document.querySelectorAll('.cv-actions, .mobile-cv-actions').forEach(function (box) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn btn-secondary';
+            btn.textContent = 'CV : Français';
+            box.appendChild(btn);
+            buttons.push(btn);
+        
+            btn.addEventListener('click', function () {
+              cvLang = cvLang === 'fr' ? 'en' : 'fr';
+              buttons.forEach(b => b.textContent = cvLang === 'fr' ? 'CV : Français' : 'CV: English');
+              const frame = document.querySelector('.cv-iframe');
+              if (frame) frame.src = file() + '#toolbar=0&navpanes=0&scrollbar=0';
+            });
+          });
+        
+          window.downloadCV = function () {
+            const link = document.createElement('a');
+            link.href = file();
+            link.download = 'ghazaoui_marwa_CV_' + cvLang + '.pdf';
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
   };
 
   window.openCVFullscreen = function () {
