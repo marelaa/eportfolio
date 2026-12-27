@@ -509,7 +509,7 @@
 
             <!-- Desktop PDF -->
             <div class="cv-pdf-container desktop-only">
-              <iframe src="img/ghazaoui_marwa_cv_frc.pdf#toolbar=0&navpanes=0&scrollbar=0"
+              <iframe src="img/ghazaoyi_marwa_cv_frc.pdf#toolbar=0&navpanes=0&scrollbar=0"
                       class="cv-iframe" title="Ghazaoui Marwa CV" loading="lazy">
               </iframe>
               <div class="cv-loading">
@@ -1206,7 +1206,14 @@
             btn.className = 'btn btn-secondary';
             btn.textContent = 'CV : Français';
             box.appendChild(btn);
-            buttons.push(btn);
+              const ref = box.querySelector('.cv-fullscreen-btn, .mobile-view-btn');
+                if (ref) {
+                  const s = getComputedStyle(ref);
+                  ['padding', 'borderRadius', 'fontSize', 'fontWeight', 'border'].forEach(function (p) {
+                    btn.style[p] = s[p];
+                  });
+                }
+             buttons.push(btn);
         
             btn.addEventListener('click', function () {
               cvLang = cvLang === 'fr' ? 'en' : 'fr';
