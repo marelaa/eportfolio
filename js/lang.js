@@ -31,7 +31,7 @@
   // Short texts: English : French
   const T = {
     "Welcome":"Accueil","Engineering":"Ingénierie","Career":"Parcours","Mobility":"Mobilité","Engagement":"Engagement","Activities":"Activités","contact":"Contact",
-    "Hello, I'm":"Bonjour, je suis","Electronics Student":"Étudiante en électronique","Systems Integration":"Intégration de Systèmes",,
+    "Hello, I'm":"Bonjour, je suis","Electronics Student":"Étudiante en électronique","Systems Integration":"Intégration de Systèmes",
     "View My Work":"Voir mes projets","Get In Touch":"Me contacter",
     "Projects and skills from my engineering studies":"Projets et compétences issus de ma formation d'ingénieure",
     "Projects":"Projets","Filter by Category:":"Filtrer par catégorie :","All Projects":"Tous les projets","Hardware":"Matériel","Software":"Logiciel",
