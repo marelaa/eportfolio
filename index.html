@@ -509,7 +509,7 @@
 
             <!-- Desktop PDF -->
             <div class="cv-pdf-container desktop-only">
-              <iframe src="img/cv.pdf#toolbar=0&navpanes=0&scrollbar=0"
+              <iframe src="img/ghazaoui_marwa_cv_frc.pdf#toolbar=0&navpanes=0&scrollbar=0"
                       class="cv-iframe" title="Ghazaoui Marwa CV" loading="lazy">
               </iframe>
               <div class="cv-loading">
@@ -612,7 +612,7 @@
 
     </div>
   </div>
-   
+</section>
 <section id="Engagement" class="section">
   <div class="container">
     <h2 class="section-title">Engagement</h2>
@@ -768,7 +768,7 @@
             </p>
             <div class="eng-points">
               <div class="achievement-item"><span>Discovering other cultures through stories and authors from different backgrounds</span></div>
-              <div class="achievement-item"></span><span>Exploring new ideas and learning to see a subject from several points of view</span></div>
+              <div class="achievement-item"><span><span>Exploring new ideas and learning to see a subject from several points of view</span></div>
             </div>
             <div class="project-tech">
               <span class="tech-tag">Curiosity</span>
@@ -804,7 +804,7 @@
   #Activities .achievement-item::before { display: none; }
 </style>
     
-</section>
+
         
         <!-- Contact Section -->
         <section id="contact" class="section">
@@ -848,7 +848,7 @@
                     </div>
                     
                     <div class="contact-methods">
-                        <div class="contact-method" onclick="window.location.href='mailto:marwaghazaoui2020@gmail.com'">
+                        <div class="contact-method" onclick="window.location.href='mailto:marwa.ghazaoui@etu.inp-n7.fr'">
                             <div class="contact-icon-wrapper">
                                 <span class="contact-icon">
                                     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -865,7 +865,7 @@
                                     <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
                                 </svg>
                             </button>
-                        </div>                        <div class="contact-method" onclick="window.open('www.linkedin.com/in/ghazaoui-marwa-a3782832a', '_blank')">
+                        </div>                        <div class="contact-method" onclick="window.open('https://www.linkedin.com/in/ghazaoui-marwa-a3782832a', '_blank')">
                             <div class="contact-icon-wrapper">
                                 <span class="contact-icon">
                                     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -1191,5 +1191,45 @@
     <script src="js/card-tilt.js"></script>
                        
 <script src="js/lang.js"></script>
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  let cvLang = 'fr';
+  const file = () => cvLang === 'fr' ? 'img/cv.pdf' : 'img/ghazaoui_marwa_cv_eng.pdf';
+  const buttons = [];
+
+  document.querySelectorAll('.cv-actions, .mobile-cv-actions').forEach(function (box) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn btn-secondary';
+    btn.textContent = 'CV : Français';
+    box.appendChild(btn);
+    buttons.push(btn);
+
+    btn.addEventListener('click', function () {
+      cvLang = cvLang === 'fr' ? 'en' : 'fr';
+      buttons.forEach(b => b.textContent = cvLang === 'fr' ? 'CV : Français' : 'CV: English');
+      const frame = document.querySelector('.cv-iframe');
+      if (frame) frame.src = file() + '#toolbar=0&navpanes=0&scrollbar=0';
+    });
+  });
+
+  window.downloadCV = function () {
+    const link = document.createElement('a');
+    link.href = file();
+    link.download = 'ghazaoui_marwa_CV_' + cvLang + '.pdf';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+  };
+
+  window.openCVFullscreen = function () {
+    window.open(file(), '_blank');
+  };
+});
+</script>
+
 </body>
 </html>
